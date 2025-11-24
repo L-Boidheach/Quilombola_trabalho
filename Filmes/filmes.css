@@ -1,0 +1,152 @@
+/* styles.css */
+body {
+    font-family: 'Noto Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+
+    /* Fundo sofisticado: tom escuro uniforme com leve vinheta e textura suave */
+    background-color: #0e0e0e;
+    background-image:
+        radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 60%),
+        radial-gradient(circle at 80% 80%, rgba(255, 255, 255, 0.04) 0%, transparent 70%);
+
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 20px 20px;
+    background-color: #111; /* fundo escuro e elegante */
+    color: #f5f5f5;
+
+    /* Linha fina panafricana minimalista */
+    border-bottom: 4px solid transparent;
+    border-image: linear-gradient(90deg, #C8102E, #FFD100, #007A33) 1;
+
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+header h1 {
+    font-family: 'Noto Sans', sans-serif;
+    font-size: 3rem;
+    margin: 0;
+    letter-spacing: 1px;
+    color: #FFD700;
+}
+
+header p {
+    font-family: 'Noto Sans', sans-serif;
+    margin-top: 10px;
+    font-size: 1.1rem;
+    opacity: 0.85;
+}
+
+
+main {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* GRID DE FILMES */
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* CARTÃO DE FILME — ESTILO LUXO MINIMALISTA */
+/* CARTÃO DE FILME — estilo da landing page (section) */
+.movie-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.03); /* cinza muito suave */
+    border: 1px solid rgba(255, 215, 0, 0.18); /* dourado suave */
+    border-radius: 14px;
+    padding: 20px; /* mantém tamanho original */
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25); /* mantém sombra */
+    backdrop-filter: blur(4px); /* vidro leve como section */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-6px);
+    border-color: #FFD700;
+    box-shadow: 0 12px 25px rgba(255, 215, 0, 0.25);
+}
+
+/* IMAGENS */
+.movie-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* TÍTULOS */
+.movie-card h2 {
+    margin: 0;
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #FFD700;
+}
+
+/* TEXTOS */
+.movie-card p {
+    margin: 8px 0;
+    font-size: 0.95em;
+    color: #DDDDDD;
+}
+
+/*Efeitos de Link*/
+
+.movie-card a {
+    text-decoration: none;
+    color: #FFD700; /* cor inicial */
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.movie-card a::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px; /* distância do texto */
+    width: 0;
+    height: 2px;
+    background-color: #FFD700;
+    transition: width 0.3s ease;
+}
+
+.movie-card a:hover {
+    color: #fffacd; /* muda levemente a cor */
+}
+
+.movie-card a:hover::after {
+    width: 100%; /* anima o sublinhado */
+}
+
+
+
+.synopsis {
+    font-style: italic;
+    color: #B5B5B5;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #111;
+    color: #fff;
+    margin-top: 60px;
+    font-size: 0.9em;
+    letter-spacing: 0.5px;
+}
+
+/* PADRÃO GEOMÉTRICO AFRICANO MINIMALISTA */
+/* REMOVER o pseudo-elemento feio */
+.movie-card::before {
+    content: none;
+}
